@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Tailwind Css Cdn -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome cdn -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- CSS FILE -->
+    <style>
+        * {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+
+    <title>Tea House</title>
+</head>
+
+<body>
+    <!-- Banner Section -->
+    <section class="grid grid-cols-1 md:grid-cols-2 container mx-auto  w-[1200px]">
+        <div class="banner-left space-y-[30px]">
+            <h1 class="text-[80px] font-bold">It's good <br> Tea time at The <br>Tea House</h1>
+            <p class="text-[#777777]">Tea is a beverage that is made by steeping tea leaves in hot water. It is one of
+                the most popular drinks
+                in the world.</p>
+            <button
+                class="py-2 px-3 text-white font-semibold bg-linear-to-r from-[#FF8938] to-[#ff0000] rounded-md">Explore
+                More <span class="-rotate-45 inline-block"><i class="fa-solid fa-arrow-right"></i></span></button>
+        </div>
+        <div class="banner-right flex items-end justify-end relative">
+            <img src="./images/banner.png" alt="">
+            <!-- Rating Div -->
+            <div
+                class="bg-white rounded-xl shadow-2xl flex justify-center items-center w-[220px] absolute bottom-[15px] gap-2 left-[190px] py-[25px] px-[23px]">
+                <img src="" alt="">
+                <div>
+                    <h2>5.00</h2>
+                    <p>Trust Rating</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="container mx-auto mt-[100px] w-[1200px]">
+        <div class="text-center space-y-[23px]">
+            <h1 class="text-[40px] font-bold">Our Features</h1>
+            <p class="text-[#777777]">Tea is a beverage that is made by steeping tea leaves in hot water. It is one of
+                the most popular drinks
+                in the world.</p>
+        </div>
+
+        <!-- Features Cards -->
+        <div class="grid grid-cols-1 md:grid-cols-3 xl:grid-cols-4 gap-10 mt-[50px]">
+            <!-- Card 1 -->
+            <div class="bg-white rounded-xl shadow-2xl p-[30px] text-center space-y-[21px]">
+                <img src="./images/tea-1.png" alt="" class="mx-auto">
+                <h2 class="text-[24px] font-bold">Premium Quality</h2>
+                <p class="text-[#777777]">Tea is a beverage that is made by steeping tea leaves in hot water.</p>
+            </div>
+            <!-- Card 2 -->
+            <div class="bg-white rounded-xl shadow-2xl p-[30px] text-center space-y-[21px]">
+                <img src="./images/tea-2.png" alt="" class="mx-auto">
+                <h2 class="text-[24px] font-bold">Premium Quality</h2>
+                <p class="text-[#777777]">Tea is a beverage that is made by steeping tea leaves in hot water.</p>
+            </div>
+            <!-- Card 3 -->
+            <div class="bg-white rounded-xl shadow-2xl p-[30px] text-center space-y-[21px]">
+                <img src="./images/tea-3.png" alt="" class="mx-auto">
+                <h2 class="text-[24px] font-bold">Premium Quality</h2>
+                <p class="text-[#777777]">Tea is a beverage that is made by steeping tea leaves in hot water.</p>
+            </div>
+            <!-- Card 4 -->
+            <div class="bg-white rounded-xl shadow-2xl p-[30px] text-center space-y-[21px]">
+                <img src="./images/tea-4.png" alt="" class="mx-auto">
+                <h2 class="text-[24px] font-bold">Premium Quality</h2>
+                <p class="text-[#777777]">Tea is a beverage that is made by steeping tea leaves in hot water.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Great Tea Section -->
+    <section class="container mx-auto mt-[100px] w-[1200px] grid grid-cols-1 md:grid-cols-2 gap-8 mb-[90px]">
+        <div class="great-tea-left grid grid-cols-2 gap-[30px] grid-rows-3">
+            <div class="bg-linear-to-r from-[#ff0000] to-[#ff8938] opacity-10 rounded-md"></div>
+            <div class="row-span-2 flex justify-center items-center bg-[#e6a6261a] rounded-md">
+                <img src="./images/fresh-1.png" alt="">
+            </div>
+            <div class="row-span-2 flex justify-center items-center bg-[#5776391a] rounded-md">
+                <img src="./images/fresh-2.png" alt="">
+            </div>
+            <div class="bg-linear-to-r from-[#d9d9d9] to-[#ffffff00] rounded-md"></div>
+        </div>
+        <div class="great-tea-right space-y-4">
+            <h2 class="text-[45px] font-bold">Great Tea, Freshly <br>Presented</h2>
+            <p class="text-[#777777]">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Iusto eligendi aliquam
+                saepe autem veritatis ex quos veniam fuga accusantium mollitia?</p>
+            <h2 class="text-[20px] font-bold">Unique Taste</h2>
+            <p class="text-[#777777]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis, eveniet?</p>
+            <h2 class="text-[20px] font-bold">Premium Quality</h2>
+            <p class="text-[#777777]">Lorem ipsum dolor sit amet consectetur adipisicing elit. Praesentium doloribus
+                mollitia repellendus dolor amet vero!</p>
+        </div>
+    </section>
+
+    <!-- Meet our super clients -->
+    <section
+        class="container mx-auto mt-[100px] grid grid-cols-1 xl:grid-cols-2 mb-[90px] lg:gap-8 gap-16 w-[1200px] bg-linear-to-r from-[#ff8938] to-[#ff0000] p-[70px] rounded-xl">
+        <div class="meet-left text-white flex items-center">
+            <div class="space-y-4">
+                <h2 class="text-[45px] font-bold">Meet Our Super <br>Clients</h2>
+                <p class="text-[#f4f4f4] font-[500px]">Lorem ipsum dolor sit amet consectetur adipisicing elit.
+                    Quisquam, voluptatum.</p>
+                <button class="bg-white text-white px-5 py-3 rounded-md font-bold"> <span
+                        class="bg-linear-to-r from-[#ff8938] to-[#ff0000] bg-clip-text text-transparent">Show
+                        All</span></button>
+            </div>
+        </div>
+        <div class="meet-right space-y-4 relative pl-[120px]">
+            <!-- review card 1 -->
+            <div class="bg-white rounded-lg p-9 w-[433px] absolute top-[110px] -left-[11px] z-50">
+                <p class="text-[#777777]">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates ut
+                    aliquid at dicta! At consectetur id architecto fuga excepturi! Inventore!</p>
+                <h2 class="font-bold text-xl">Habib Wahid</h2>
+                <h3 class="text-[#777777] font-semibold">Web Developer</h3>
+                <div class="bg-white absolute -top-[30px] -left-[30px] p-2 rounded-full">
+                    <img src="./images/client.png" alt="" class="">
+                </div>
+                <img src="./images/circles.png" alt="" class="absolute right-[11px] bottom-[11px]">
+            </div>
+            <!-- review card 2 -->
+            <div class="bg-white rounded-lg p-9 w-[433px] relative mb-[50px] opacity-38">
+                <p class="text-[#777777]">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates ut
+                    aliquid at dicta! At consectetur id architecto fuga excepturi! Inventore!</p>
+                <h2 class="font-bold text-xl">Habib Wahid</h2>
+                <h3 class="text-[#777777] font-semibold">Web Developer</h3>
+                <div class="bg-white absolute -top-[30px] -left-[30px] p-2 rounded-full">
+                    <img src="./images/client.png" alt="" class="">
+                </div>
+                <img src="./images/circles.png" alt="" class="absolute right-[11px] bottom-[11px]">
+            </div>
+            <!-- review card 3 -->
+            <div class="bg-white rounded-lg p-9 w-[433px] relative opacity-38">
+                <p class="text-[#777777]">Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates ut
+                    aliquid at dicta! At consectetur id architecto fuga excepturi! Inventore!</p>
+                <h2 class="font-bold text-xl">Habib Wahid</h2>
+                <h3 class="text-[#777777] font-semibold">Web Developer</h3>
+                <div class="bg-white absolute -top-[30px] -left-[30px] p-2 rounded-full">
+                    <img src="./images/client.png" alt="" class="">
+                </div>
+                <img src="./images/circles.png" alt="" class="absolute right-[11px] bottom-[11px]">
+            </div>
+        </div>
+    </section>
+</body>
+
+</html>
